@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-d830c0d6f32b78cf986e6e2e",
+      "fullName": "Bernice Bala",
+      "username": "bala",
+      "email": "bernicebala7@gmail.com",
+      "phone": "08123429777",
+      "passwordHash": "d3077532618572e7e85b126c31a9384f:747f5fc9f64c76898b8645da6be5f9b4d1b0f1ccfa8ede83cfd9cae008c218db90735bfecac65c04071c6e2593864aa35ddc7a6dfc0ff39b515d1a3996c35070",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-d40f3c8b0038c8862d2e794e",
+      "createdAt": "2026-11-28T23:51:37.877Z",
+      "activatedAt": "2026-11-28T23:51:37.877Z"
+    },
+    {
       "id": "USER-983f797e45af54d4b13b881f",
       "fullName": "olamide abdulsalam",
       "username": "olamideabdulsalam552",
