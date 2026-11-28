@@ -97703,6 +97703,43 @@
         }
       ],
       "lastTapAt": 0
+    },
+    "USER-04efe1671c3fedfd24b081c3": {
+      "balance": 3500,
+      "todayDate": "2026-11-28",
+      "todayEarnings": 3500,
+      "tapPoints": 0,
+      "tapCount": 0,
+      "tapDailyPoints": 0,
+      "tapDailyEarnings": 0,
+      "videoEarnings": 3500,
+      "claimedVideos": [
+        "bigger-escapes",
+        "bigger-fun"
+      ],
+      "processedEvents": [
+        "bbc8f302-aa8c-416f-8893-e1bf4957036c",
+        "55e250cf-c63f-4902-ab55-685f2f9c0ea7"
+      ],
+      "history": [
+        {
+          "id": "55e250cf-c63f-4902-ab55-685f2f9c0ea7",
+          "title": "Video Rewards",
+          "subtitle": "For Bigger Fun",
+          "amount": 1750,
+          "date": "2026-11-28T15:57:31.857Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "bbc8f302-aa8c-416f-8893-e1bf4957036c",
+          "title": "Video Rewards",
+          "subtitle": "For Bigger Escapes",
+          "amount": 1750,
+          "date": "2026-11-28T15:57:31.857Z",
+          "currency": "NGN"
+        }
+      ],
+      "lastTapAt": 0
     }
   }
 }
