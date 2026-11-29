@@ -40638,13 +40638,13 @@
       "lastTapAt": 0
     },
     "USER-bd0807c1113cc5d377797b2c": {
-      "balance": 21900,
+      "balance": 22000,
       "todayDate": "2026-11-29",
-      "todayEarnings": 2900,
-      "tapPoints": 52150,
-      "tapCount": 149,
-      "tapDailyPoints": 10150,
-      "tapDailyEarnings": 2900,
+      "todayEarnings": 3000,
+      "tapPoints": 52500,
+      "tapCount": 150,
+      "tapDailyPoints": 10500,
+      "tapDailyEarnings": 3000,
       "videoEarnings": 7000,
       "claimedVideos": [
         "bigger-escapes",
@@ -40805,9 +40805,18 @@
         "6dffaa8d-d7e1-4055-b793-8cc14f9d4888",
         "adcd9e00-dc6e-40df-8895-9b51d8ccb949",
         "ccd6a2c0-96d3-450a-b07a-9da98fd42b88",
-        "54dc8000-a281-4c8e-bc8b-43413029ec54"
+        "54dc8000-a281-4c8e-bc8b-43413029ec54",
+        "8ee0675c-fbe0-4356-a615-b11cfbf1b595"
       ],
       "history": [
+        {
+          "id": "8ee0675c-fbe0-4356-a615-b11cfbf1b595",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-11-29T11:43:37.097Z",
+          "currency": "NGN"
+        },
         {
           "id": "54dc8000-a281-4c8e-bc8b-43413029ec54",
           "title": "Tap Rewards",
