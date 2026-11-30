@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-0d91bd131fd36a3eea58f912",
+      "fullName": "Afolabi Adebayo",
+      "username": "foladebayo",
+      "email": "adebayoomolade7@gmail.com",
+      "phone": "08133358051",
+      "passwordHash": "edbd5e94881fa77605daf792114dc656:3133a41b3632065bc20894d511cadf4ba1de89ca3e3112548253eb0833f11b0f9bb5e3db75db24374798ed85f4f9c76dfbec5c27acf58687ef54b0ecae9758b7",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-f7b6332b69c51c23281bde9a",
+      "createdAt": "2026-11-30T14:24:05.291Z",
+      "activatedAt": "2026-11-30T14:24:05.291Z"
+    },
+    {
       "id": "USER-86873b9cf152bdb5a25c1208",
       "fullName": "Umar Faruq Ahmad",
       "username": "umar001",
