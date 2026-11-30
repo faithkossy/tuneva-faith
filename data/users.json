@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-86873b9cf152bdb5a25c1208",
+      "fullName": "Umar Faruq Ahmad",
+      "username": "umar001",
+      "email": "2024faruqumar@gmail.com",
+      "phone": "08145220027",
+      "passwordHash": "be6be22e54563b4b4aad367fe18aedcc:3ec1d29cd165d221a08b571c4f0c4c31e62f961a1ba2573c4cf3f40634d8318c804c71eadf9cff4be2cda78283c693fbe5af59d461d73cd2c4bcc576ab376079",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-fc276e1dca0898bb013e008c",
+      "createdAt": "2026-11-30T13:45:35.792Z",
+      "activatedAt": "2026-11-30T13:45:35.792Z"
+    },
+    {
       "id": "USER-d830c0d6f32b78cf986e6e2e",
       "fullName": "Bernice Bala",
       "username": "bala",
