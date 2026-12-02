@@ -143446,21 +143446,31 @@
       "lastTapAt": 0
     },
     "USER-a9c095d1258bb459b123ecda": {
-      "balance": 1750,
+      "balance": 3500,
       "todayDate": "2026-12-02",
-      "todayEarnings": 1750,
+      "todayEarnings": 3500,
       "tapPoints": 0,
       "tapCount": 0,
       "tapDailyPoints": 0,
       "tapDailyEarnings": 0,
-      "videoEarnings": 1750,
+      "videoEarnings": 3500,
       "claimedVideos": [
-        "seyi-vibes"
+        "seyi-vibes",
+        "bigger-escapes"
       ],
       "processedEvents": [
-        "46797cc5-76a4-401f-8e5a-7abc0e3c3a52"
+        "46797cc5-76a4-401f-8e5a-7abc0e3c3a52",
+        "788232d9-a2a5-49d7-b8a8-15f4e25798f3"
       ],
       "history": [
+        {
+          "id": "788232d9-a2a5-49d7-b8a8-15f4e25798f3",
+          "title": "Video Rewards",
+          "subtitle": "For Bigger Escapes",
+          "amount": 1750,
+          "date": "2026-12-02T22:35:26.684Z",
+          "currency": "NGN"
+        },
         {
           "id": "46797cc5-76a4-401f-8e5a-7abc0e3c3a52",
           "title": "Video Rewards",
