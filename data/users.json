@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-bdf60bc8c3e07e244f57c9a9",
+      "fullName": "Faith Okoro",
+      "username": "faithokoro213",
+      "email": "faithokoro@gmail.com",
+      "phone": "08055643695",
+      "passwordHash": "478d8625363869443b642cae463f82b3:fa7c4d13bb0df8783080112372c2bed561c1f2cb6f2085cac9914485da3f3d5f2d7ede02051ca3015af65abddd6fa00344458ae2e7aa95dba1400a4af660ab1a",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-7d6ac615df9c6ad4bc2f1920",
+      "createdAt": "2026-12-02T14:28:58.009Z",
+      "activatedAt": "2026-12-02T14:28:58.009Z"
+    },
+    {
       "id": "USER-17ad903bba0645c9d712c9c1",
       "fullName": "Faith Kossy",
       "username": "kosy12345",
