@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-9a732c95f1a5f14cabfc13fb",
+      "fullName": "Ibitoye Eniola",
+      "username": "ibitoyeeniola201130",
+      "email": "oluwatoyinibitoye77@gmail.com",
+      "phone": "07042408904",
+      "passwordHash": "510931ad8731890259b77f6abe49cd2d:250a9e639153fcd793c6334588ae319ddc0b3bd01ad4f7d82997ca24b94ef7add6a60e38a68535603750e95e1fd705972b3ee018c8f0d1b8afc954ae40dfa1c7",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-c78dc8d15db44a4bce4f90b5",
+      "createdAt": "2026-12-02T18:17:19.936Z",
+      "activatedAt": "2026-12-02T18:17:19.936Z"
+    },
+    {
       "id": "USER-bdf60bc8c3e07e244f57c9a9",
       "fullName": "Faith Okoro",
       "username": "faithokoro213",
