@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-ce8de95a369214ec37351788",
+      "fullName": "Patricia akhigba",
+      "username": "williams",
+      "email": "johnwickedness11@gmail.com",
+      "phone": "07072244022",
+      "passwordHash": "1c3f7756bd022202435fbc6860e642f4:54fc27a011e7a0c134332dc0574450e474c7a9ad503e4416f6900a6c0d12382cee8c728e1e05b9ff4799c2a67e86549949ae7a005e81889aa78a1813ac10a112",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-0c0a6087f9435494d19d2d9b",
+      "createdAt": "2026-12-02T20:22:36.852Z",
+      "activatedAt": "2026-12-02T20:22:36.852Z"
+    },
+    {
       "id": "USER-0bc459d2bcfefb6cc96173b5",
       "fullName": "Nnor Faith",
       "username": "leelee",
