@@ -12,16 +12,18 @@
       "method": "paga",
       "provider": "movantra",
       "reference": "tv_1796235306307_f2ab3b7c99",
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "eb2b16f20ffe2a03959245f52052bd1d0deb33ef403ef72184354a5befea10a6",
       "createdAt": "2026-12-02T18:15:07.425Z",
-      "processedAt": null,
+      "processedAt": "2026-12-02T18:17:19.936Z",
       "activation": true,
       "activationExpiresAt": "2026-12-02T19:05:07+00:00",
-      "pofPass": null,
-      "pofGeneratedAt": null,
+      "pofPass": "IB19ITDN17WE",
+      "pofGeneratedAt": "2026-12-02T18:17:19.936Z",
       "pofUsed": false,
-      "pofUsedAt": null
+      "pofUsedAt": null,
+      "approvalSource": "movantra_webhook",
+      "movantraWebhookProcessed": true
     },
     {
       "id": "PAY-TUNEVA-6e13134daa014b2b04cd978f",
