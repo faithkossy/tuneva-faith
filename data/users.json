@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-6d508192bc5ebef52be70b8e",
+      "fullName": "Ruth Kenneth",
+      "username": "ruth",
+      "email": "ruthkenneth330@gmail.com",
+      "phone": "07040882491",
+      "passwordHash": "a98806fa5c0cfe86904d18cf422a9361:0254cbac8ac758df6935bfd52ed30abb38b2dc0278e27d59562df0d74b7116c764ab7f2b67acc3a58b5f23f9f9a1b41485a9c2da32f2719c74d5979b5dbd6a59",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-6d001edac13da78b72521a36",
+      "createdAt": "2026-12-02T19:21:52.323Z",
+      "activatedAt": "2026-12-02T19:21:52.323Z"
+    },
+    {
       "id": "USER-2f6ebb068656bdae78ed2b90",
       "fullName": "Ebubechi Jerry",
       "username": "kenneth",
