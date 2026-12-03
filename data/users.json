@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-ac95cd71b590f127650036d7",
+      "fullName": "Omolu Charles",
+      "username": "charlie",
+      "email": "charles.omolu@gmail.com",
+      "phone": "08034067833",
+      "passwordHash": "56884073d088dadbdb31548c6c38f630:e2461898602db40ca7fda0ea5b91816647a58a50a51835086a40f85b2d46cc063a0ae59c86d03fcf9157109bd19f2802d9773f222a985bb121d22e5dc2f2e3cc",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-a1823bd3cad5c7e4e12392e8",
+      "createdAt": "2026-12-03T10:31:56.149Z",
+      "activatedAt": "2026-12-03T10:31:56.149Z"
+    },
+    {
       "id": "USER-58a0f2fe41c3a7a115716785",
       "fullName": "Off kgj",
       "username": "hghgcg",
