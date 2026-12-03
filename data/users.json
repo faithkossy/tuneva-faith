@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-e55505a2c9d501f08489f214",
+      "fullName": "Christian Obinna Ochemba",
+      "username": "obinna",
+      "email": "ifeanyieberechukwu417@gmail.com",
+      "phone": "08166283561",
+      "passwordHash": "34642fcebef8637c67ea2bbc71a557dd:f1a15db3f7d3ad146e71e3b6fd44f0c6cb8d66079ffe306ac360ce1ffaed42d057309b7c6b8dca92c5c76ac599b4550d18a59b2a5fe6c7b38780322986318cee",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-bf7d77202e21fe17c250e84b",
+      "createdAt": "2026-12-03T08:20:10.380Z",
+      "activatedAt": "2026-12-03T08:20:10.380Z"
+    },
+    {
       "id": "USER-711dee79addbce2c76f908f6",
       "fullName": "Ebri Mabel Christopher",
       "username": "mabel_234",
