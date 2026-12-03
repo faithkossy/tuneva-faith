@@ -156916,23 +156916,186 @@
       "lastTapAt": 0
     },
     "USER-3b433bab4d456ebec6d9cd4c": {
-      "balance": 3500,
+      "balance": 6950,
       "todayDate": "2026-12-03",
-      "todayEarnings": 3500,
-      "tapPoints": 0,
-      "tapCount": 0,
-      "tapDailyPoints": 0,
-      "tapDailyEarnings": 0,
-      "videoEarnings": 3500,
+      "todayEarnings": 6950,
+      "tapPoints": 5950,
+      "tapCount": 17,
+      "tapDailyPoints": 5950,
+      "tapDailyEarnings": 1700,
+      "videoEarnings": 5250,
       "claimedVideos": [
         "seyi-vibes",
-        "bigger-escapes"
+        "bigger-escapes",
+        "bigger-joyrides"
       ],
       "processedEvents": [
         "tv_1796331365233_fxh71epzill",
-        "tv_1796331420691_du8gjn5h26h"
+        "tv_1796331420691_du8gjn5h26h",
+        "tv_1796331498940_rf9yetd27m8",
+        "tv_1796331505490_yqul4ldlcgi",
+        "tv_1796331505870_dcf8qcso6ba",
+        "tv_1796331506233_5v22eptsank",
+        "tv_1796331506585_xr439sadgkl",
+        "tv_1796331506939_t6a7g3cuul8",
+        "tv_1796331507299_q23sykwymtk",
+        "tv_1796331507674_514atbrjkds",
+        "tv_1796331508039_astniskroeu",
+        "tv_1796331508402_3vt01rd10nw",
+        "tv_1796331508770_3z1dxx0a4q5",
+        "tv_1796331509159_jsmzzr4tpk",
+        "tv_1796331509527_cbgkko15e",
+        "tv_1796331509893_z152gzt2f5i",
+        "tv_1796331510273_bfxk4s7strr",
+        "tv_1796331510737_32t1pu5igii",
+        "tv_1796331511022_ax2hkfc2xxj",
+        "tv_1796331511424_7qe2f1yhmfi"
       ],
       "history": [
+        {
+          "id": "tv_1796331511424_7qe2f1yhmfi",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "tv_1796331511022_ax2hkfc2xxj",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "tv_1796331510737_32t1pu5igii",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "tv_1796331510273_bfxk4s7strr",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "tv_1796331509893_z152gzt2f5i",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "tv_1796331509527_cbgkko15e",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "tv_1796331509159_jsmzzr4tpk",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "tv_1796331508770_3z1dxx0a4q5",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "tv_1796331508402_3vt01rd10nw",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "tv_1796331508039_astniskroeu",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "tv_1796331507674_514atbrjkds",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "tv_1796331507299_q23sykwymtk",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "tv_1796331506939_t6a7g3cuul8",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "tv_1796331506585_xr439sadgkl",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "tv_1796331506233_5v22eptsank",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "tv_1796331505870_dcf8qcso6ba",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "tv_1796331505490_yqul4ldlcgi",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "tv_1796331498940_rf9yetd27m8",
+          "title": "Video Rewards",
+          "subtitle": "For Bigger Joyrides",
+          "amount": 1750,
+          "date": "2026-12-03T20:58:35.564Z",
+          "currency": "NGN"
+        },
         {
           "id": "tv_1796331420691_du8gjn5h26h",
           "title": "Video Rewards",
