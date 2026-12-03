@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-fa07bc230f705c55eb47783a",
+      "fullName": "Chimezie Eke",
+      "username": "chimezie2478",
+      "email": "chimezieeke247814@gmail.com",
+      "phone": "09131892198",
+      "passwordHash": "3032ac6b609c28b78555e998fe2637cd:2f104d8d24b6e6ecbd95013ab42eac105fc23db6d50d0197f39c483754b5f602c93443c54b6d7b65be0a2463c636da41636d8f9f973b273efd6d9880a8a843d3",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-99fcebeed0e861be65009606",
+      "createdAt": "2026-12-03T08:43:43.858Z",
+      "activatedAt": "2026-12-03T08:43:43.858Z"
+    },
+    {
       "id": "USER-e55505a2c9d501f08489f214",
       "fullName": "Christian Obinna Ochemba",
       "username": "obinna",
