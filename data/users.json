@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-d3e979b8601eb6f8d123371c",
+      "fullName": "Johnson ibe",
+      "username": "johnson",
+      "email": "johnsonibe789@gmail.com",
+      "phone": "09114370067",
+      "passwordHash": "070b2bcba76e8e67d3373dad57f2aca4:3c2b8cd83a363d5b82ee0b6fa5a3aced694b21a65fcbeef0c5bacf366e86be806fde3e51e3bb57a188c0b177bba9347ee692cc7c1d837c9d2ba0e1c4f76fe467",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-193ecd2d6e8b4c08576c2b05",
+      "createdAt": "2026-12-03T17:58:07.109Z",
+      "activatedAt": "2026-12-03T17:58:07.109Z"
+    },
+    {
       "id": "USER-85283a574f7870f4af740503",
       "fullName": "Imole mayowa",
       "username": "jay",
