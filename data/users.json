@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-03aabfa0edf5a37a997347f4",
+      "fullName": "Khareemah jimoh",
+      "username": "reemah",
+      "email": "khareemahjimoh@gmail.com",
+      "phone": "09134371576",
+      "passwordHash": "c3ce819359a63977606c44e86522fb2d:bfe8734579458acaf148951e49367db04c6b82edc9011e9135dae6f700a587d1a8b4207be21d8d7c403ab79edded1f91fcfddc435088fe9cb7aba138891c0c78",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-0d048f979dc2ebb3153896d9",
+      "createdAt": "2026-12-03T12:35:57.184Z",
+      "activatedAt": "2026-12-03T12:35:57.184Z"
+    },
+    {
       "id": "USER-ac95cd71b590f127650036d7",
       "fullName": "Omolu Charles",
       "username": "charlie",
