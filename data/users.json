@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-33ccab352d6b2c54d093256c",
+      "fullName": "Johnson ibe",
+      "username": "ibe",
+      "email": "johnsonibe204@gemail.com",
+      "phone": "08012345678",
+      "passwordHash": "842012c4dfa6f10bed11a19edbdcf7a3:39ccf12989860e4654b5545d4d2e116b380a56a866e4eb4f89a2cfbcf2d89c5c2380b4f26c675037bc11bdadaec28e1b783ac25220c45e5ab871defe6a219877",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-7452246be72bae475df6040e",
+      "createdAt": "2026-12-06T20:47:30.079Z",
+      "activatedAt": "2026-12-06T20:47:30.079Z"
+    },
+    {
       "id": "USER-754cd493f82c2e55e707a9a0",
       "fullName": "Delight Obasigwe",
       "username": "loveme",
