@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-1809e41d9b21e197004224f4",
+      "fullName": "Ogbodo Chibuike",
+      "username": "peter",
+      "email": "ogbodochibuike001@gmail.com",
+      "phone": "09034314308",
+      "passwordHash": "94d9d0119a57fd2905ab99266bcddd01:f7fcab5dba68e1fe3b560f7348696674ccc703a8cc14a778bd7c0bc750a7fe568de94207104dd2b291dd117c62a88e12ac41c1c2695d0bfd55154ee02cf1ba82",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-a8c3913edbe9efb587f86a97",
+      "createdAt": "2026-12-09T19:08:44.761Z",
+      "activatedAt": "2026-12-09T19:08:44.761Z"
+    },
+    {
       "id": "USER-7f2a99fd012e8402f881da1f",
       "fullName": "Popoola Waliyah",
       "username": "popswaliyah",
