@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-11cf707c476e819d80086ea6",
+      "fullName": "Ayo Ayomide",
+      "username": "ayo",
+      "email": "oriloyeayomide141@gmail.com",
+      "phone": "08164226283",
+      "passwordHash": "d343980ac7b3dfeaddab629225b04d1a:d68b185b88d5dc5b72f9147a10d11bf07f551fa370a768efb4e87ff27fb89ae743b8b61ee439d719c1d8b4fd21b9d0913561d944d8ae999f33c79f8bb8e721a3",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-9a9c212c5ba3b094715d1864",
+      "createdAt": "2026-12-12T08:06:03.346Z",
+      "activatedAt": "2026-12-12T08:06:03.346Z"
+    },
+    {
       "id": "USER-353e32dcc7271197795a8a30",
       "fullName": "Chirzendan selumun",
       "username": "selumun",
