@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-c0c992b5da98be8928b81c82",
+      "fullName": "OLAIYA MICHAEL ADELEYE",
+      "username": "oliuruh",
+      "email": "olaiyaadeleye1@gmail.com",
+      "phone": "07080011738",
+      "passwordHash": "e12f15679a5a0f5260b4cd999befbb17:da253f389efc33701c70109ec2a3c2cea7cde1b3f676f5440fb84063186bd720ca1cef4627b9d3e0268e4bd1b24587b90da326d8357d173e5d268809a81bcfd0",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-5b14114f1082a1a8f3b4d0a7",
+      "createdAt": "2026-12-17T15:03:58.673Z",
+      "activatedAt": "2026-12-17T15:03:58.673Z"
+    },
+    {
       "id": "USER-11cf707c476e819d80086ea6",
       "fullName": "Ayo Ayomide",
       "username": "ayo",
