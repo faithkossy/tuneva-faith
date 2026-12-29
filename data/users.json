@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-d7cb68ef72e89f095f808a70",
+      "fullName": "Grace okode",
+      "username": "grace",
+      "email": "okode@gmail.com",
+      "phone": "09077853260",
+      "passwordHash": "b8a34d269a323d21aea0831912e95b33:bdeb34f83403036935d97399694eef67c55b987844725e5aa835666c5e4308ab0db9cac18aae28f19def7b3997826f51e29be7dfe22fbb31b2821dbd11f009ee",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-76948bc526dc7315ed11e9b2",
+      "createdAt": "2026-12-29T22:29:37.141Z",
+      "activatedAt": "2026-12-29T22:29:37.141Z"
+    },
+    {
       "id": "USER-b2d22e973e1b1f6f49361c1c",
       "fullName": "Okode anointing",
       "username": "anointing",
